@@ -1,0 +1,2 @@
+- name: git-bonsai
+  uses: egorthinks/git-bonsai@v1.0.0
